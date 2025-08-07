@@ -1,0 +1,16 @@
+# _svd: "PIC32CX1025SG41128.svd"
+
+# _modify:
+#   _peripherals:
+#     SDHC0:
+#       registers:
+#         HC1R:
+#           addressOffset: 0x28
+#           resetValue: 0x00
+
+SDHC0:
+    _modify:
+      HC1R:
+        resetValue: 0x00
+      HC1R_EMMC_MODE:
+        resetValue: 0x00
